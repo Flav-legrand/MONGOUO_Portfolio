@@ -4,10 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de Mongouo Elyse Flav-Legrand - Ingénieur en Génie Numérique">
+    <meta name="description" content="Portfolio de Mongouo Elyse Flav-Legrand - Ingénieur en Génie Numérique et Concepteur de solutions numériques">
     <meta name="keywords" content="Ingénieur, Génie Numérique, Python, Java, Big Data, MongoDB, PHP, Laravel, Flutter, IAM, SSO, OpenID Connect, Portfolio, Projets">
     <meta name="author" content="Mongouo Elyse Flav-Legrand">
-    <title>Flav-Legrand Mongouo | Ingénieur en Génie Numérique</title>
+    <title>Flav-Legrand Mongouo | Ingénieur en Génie Numérique et Concepteur de solutions numériques</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
@@ -56,7 +56,7 @@
         <div class="container">
             <div class="hero-content">
                 <h1 class="hero-title">Mongouo Elyse <span class="highlight">Flav-Legrand</span></h1>
-                <p class="hero-subtitle typing-text">Ingénieur en Génie Numérique</p>
+                <p class="hero-subtitle typing-text">Ingénieur en Génie Numérique et Concepteur de solutions numériques</p>
                 <p class="hero-description">
                     Passionné par l'innovation technologique et l'apprentissage continu
                 </p>
@@ -83,7 +83,7 @@
                 <div class="about-text">
                     <p>
                         Passionné par l'innovation technologique et l'apprentissage continu, je suis
-                        <strong>Ingénieur en Génie Numérique</strong> avec une solide expérience en données,
+                        <strong>Ingénieur en Génie Numérique et Concepteur de solutions numériques</strong> avec une solide expérience en données,
                         programmation (Python, Java), développement web et gestion de bases de données.
                     </p>
                     <p>
@@ -160,7 +160,7 @@
                     <div class="timeline-dot"></div>
                     <div class="timeline-date">2020 – 2025</div>
                     <div class="timeline-content">
-                        <h3>Ingénieur en Génie Numérique</h3>
+                        <h3>Ingénieur en Génie Numérique et Concepteur de solutions numériques</h3>
                         <p>École Supérieure Internationale de Génie Numérique de l'Université Inter-États Congo-Cameroun
                         </p>
                     </div>
@@ -340,6 +340,8 @@
         <div class="projets-filtres" role="group" aria-label="Filtrer les projets">
             <button class="filtre-btn active" data-filtre="tous">Tous</button>
             <button class="filtre-btn" data-filtre="iam">IAM &amp; sécurité</button>
+            <button class="filtre-btn" data-filtre="securite">Cybersécurité &amp; DevOps</button>
+            <button class="filtre-btn" data-filtre="data">Data</button>
             <button class="filtre-btn" data-filtre="gestion">Applications de gestion</button>
             <button class="filtre-btn" data-filtre="mobile">Mobile</button>
         </div>
@@ -389,6 +391,105 @@
         </article>
 
         <div class="projets-grid">
+
+            <!-- Legrand GRC -->
+            <div class="projet-card" data-categories="securite">
+                <div class="projet-image">
+                    <img src="https://raw.githubusercontent.com/Flav-legrand/legrand-grc/main/docs/captures/tableau-de-bord.png" alt="Legrand GRC : tableau de bord du RSSI" loading="lazy" data-lightbox>
+                    <img src="https://raw.githubusercontent.com/Flav-legrand/legrand-grc/main/docs/captures/risks.png" alt="Legrand GRC : registre des risques ISO 27005" loading="lazy" data-lightbox>
+                    <img src="https://raw.githubusercontent.com/Flav-legrand/legrand-grc/main/docs/captures/matrix.png" alt="Legrand GRC : cartographie des risques" loading="lazy" data-lightbox>
+                    <div hidden>
+                        <img src="https://raw.githubusercontent.com/Flav-legrand/legrand-grc/main/docs/captures/controls.png" alt="Legrand GRC : déclaration d'applicabilité ISO 27002" loading="lazy" data-lightbox>
+                        <img src="https://raw.githubusercontent.com/Flav-legrand/legrand-grc/main/docs/captures/rapport-dg.png" alt="Legrand GRC : rapport à la Direction générale" loading="lazy" data-lightbox>
+                    </div>
+                    <span class="projet-badge">Cybersécurité</span>
+                    <span class="galerie-compteur"><i class="fas fa-images"></i> 5</span>
+                </div>
+                <div class="projet-content">
+                    <h3>Legrand GRC — Pilotage de la sécurité de l'information</h3>
+                    <p class="projet-role"><i class="fas fa-user-gear"></i> Concepteur et développeur</p>
+                    <p>Plateforme de gouvernance, risques et conformité pour RSSI : analyse des risques ISO 27005, déclaration d'applicabilité des 93 mesures ISO 27002:2022, conformité au RGSSI de l'ANSSI Congo, suivi des audits et rapport à la Direction générale.</p>
+                    <div class="projet-tech">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>ISO 27001 / 27005</span>
+                        <span>Kubernetes</span>
+                    </div>
+                    <div class="projet-links">
+                        <a href="https://github.com/Flav-legrand/legrand-grc" target="_blank" rel="noopener" class="projet-link"><i class="fab fa-github"></i> Code source</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Legrand SOC -->
+            <div class="projet-card" data-categories="securite">
+                <div class="projet-image">
+                    <i class="fas fa-shield-halved"></i>
+                    <span class="projet-badge">Cybersécurité</span>
+                </div>
+                <div class="projet-content">
+                    <h3>Legrand SOC — Détection et réponse aux incidents</h3>
+                    <p class="projet-role"><i class="fas fa-user-gear"></i> Concepteur et développeur</p>
+                    <p>Mini-SOC conteneurisé qui attaque, détecte et répond : six scénarios d'attaque, 14 règles de détection Wazuh reliées à MITRE ATT&amp;CK, réponse active automatique et playbooks NIST SP 800-61.</p>
+                    <div class="projet-tech">
+                        <span>Wazuh</span>
+                        <span>Docker</span>
+                        <span>MITRE ATT&amp;CK</span>
+                        <span>DevSecOps</span>
+                    </div>
+                    <div class="projet-links">
+                        <a href="https://github.com/Flav-legrand/legrand-soc" target="_blank" rel="noopener" class="projet-link"><i class="fab fa-github"></i> Code source</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Legrand$ banque -->
+            <div class="projet-card" data-categories="securite">
+                <div class="projet-image">
+                    <i class="fas fa-building-columns"></i>
+                    <span class="projet-badge">DevOps</span>
+                </div>
+                <div class="projet-content">
+                    <h3>Legrand$ — Plateforme bancaire &amp; Mobile Money</h3>
+                    <p class="projet-role"><i class="fas fa-user-gear"></i> Concepteur et développeur</p>
+                    <p>Application bancaire en microservices (comptes, virements, MTN MoMo / Airtel Money), déployée sur AWS EC2 avec Docker puis Kubernetes, avec CI/CD GitHub Actions, HTTPS Let's Encrypt et authentification JWT.</p>
+                    <div class="projet-tech">
+                        <span>FastAPI</span>
+                        <span>React</span>
+                        <span>PostgreSQL</span>
+                        <span>Docker</span>
+                        <span>Kubernetes</span>
+                        <span>AWS</span>
+                    </div>
+                    <div class="projet-links">
+                        <a href="https://legrand-k8s.duckdns.org" target="_blank" rel="noopener" class="projet-link"><i class="fas fa-external-link-alt"></i> Démo en ligne</a>
+                        <a href="https://github.com/Flav-legrand/banque-mobile-money-devops" target="_blank" rel="noopener" class="projet-link"><i class="fab fa-github"></i> Code source</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Legrand$ Analytics -->
+            <div class="projet-card" data-categories="data securite">
+                <div class="projet-image">
+                    <i class="fas fa-chart-line"></i>
+                    <span class="projet-badge">Data</span>
+                </div>
+                <div class="projet-content">
+                    <h3>Legrand$ Analytics — Mobile Money et détection de fraude</h3>
+                    <p class="projet-role"><i class="fas fa-user-gear"></i> Concepteur et développeur</p>
+                    <p>Analyse de six mois d'opérations Mobile Money (MTN MoMo, Airtel Money) : indicateurs clés, activité par heure et par opérateur, et cinq règles de détection d'opérations suspectes, avec un tableau de bord web autonome.</p>
+                    <div class="projet-tech">
+                        <span>Python</span>
+                        <span>pandas</span>
+                        <span>SQL PostgreSQL</span>
+                        <span>Visualisation</span>
+                    </div>
+                    <div class="projet-links">
+                        <a href="https://flav-legrand.github.io/legrand-analytics/" target="_blank" rel="noopener" class="projet-link"><i class="fas fa-external-link-alt"></i> Tableau de bord</a>
+                        <a href="https://github.com/Flav-legrand/legrand-analytics" target="_blank" rel="noopener" class="projet-link"><i class="fab fa-github"></i> Code source</a>
+                    </div>
+                </div>
+            </div>
 
             <!-- IAM ACSI version Laravel -->
             <div class="projet-card" data-categories="iam">
